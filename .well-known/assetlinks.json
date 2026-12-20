@@ -1,0 +1,46 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bangbaek.tidyroom",
+      "sha256_cert_fingerprints": [
+        "E1:59:C3:2C:12:A5:6E:FA:4A:BF:57:6E:69:05:68:A0:37:EB:5A:09:D4:72:08:E2:BA:EE:FA:D1:98:20:5D:98",
+        "92:26:97:D8:7F:07:09:FC:1D:3A:4C:95:09:D3:CF:28:75:A8:43:31:51:5F:A3:79:86:6D:98:5D:80:CF:62:6C",
+        "8A:99:2C:1C:A6:FD:98:98:CC:FB:0F:1B:28:EF:7D:44:F4:FD:8E:A8:94:E7:8C:F9:90:BA:FF:4C:E6:FF:04:C0"
+      ]
+    },
+    "relation_extensions": {
+      "delegate_permission/common.handle_all_urls": {
+        "dynamic_app_link_components": [
+          {
+            "/": "/dubu/*"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.tidytogether.puzzle",
+      "sha256_cert_fingerprints": [
+        "7D:52:79:23:3C:8A:6F:89:9B:56:EB:22:BE:0C:D8:19:60:46:D4:0A:75:DF:2E:51:03:A8:D8:03:44:0F:F4:5E"
+      ]
+    },
+    "relation_extensions": {
+      "delegate_permission/common.handle_all_urls": {
+        "dynamic_app_link_components": [
+          {
+            "/": "/dubu/*"
+          }
+        ]
+      }
+    }
+  }
+]
