@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffefcc">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Dubu invited you! · Tidy My Boyfriend’s Room</title>
+<meta property="og:title" content="Dubu invited you!">
+<meta property="og:description" content="Play Tidy My Boyfriend’s Room with me!">
+<meta property="og:image" content="https://freesis7-glitch.github.io/dubu/dubu.png">
+<meta property="og:image:width" content="1817"><meta property="og:image:height" content="866">
+<style>
+*{box-sizing:border-box}
+html{background:#ffefcc;color:#502816;font-family:system-ui,-apple-system,sans-serif;word-break:keep-all}
+body{margin:0;display:grid;min-height:100svh;place-items:center;background:radial-gradient(#eaa45342 1.5px,transparent 2px) 0 0 / 23px 23px}
+main{max-width:457px;width:100%;padding:24px 16px;text-align:center}
+article{background:#fffaf0;border:2px solid #7b4024;border-radius:30px;overflow:hidden;box-shadow:0 5px #ce8044,0 15px 35px #b3742f29}
+img{display:block;width:100%;height:auto}
+section{padding:0 clamp(16px,6vw,28px) 22px}
+strong{display:table;position:relative;margin:-20px auto 16px;padding:8px 22px;background:#0c6259;color:#fff8dc;border:3px solid #fff4d7;border-radius:30px;line-height:1.25;font-size:15px}
+h1{font-size:clamp(21px,6vw,27px);letter-spacing:-.045em;margin:0}
+p{margin:9px 0 21px;font-size:16px;line-height:1.45}
+a{font-weight:730;color:#095d53;display:block;text-underline-offset:4px;padding:12px 4px;overflow-wrap:anywhere}
+.play{font-size:20px;background:linear-gradient(#179986,#087366);border:2px solid #074a40;border-radius:17px;color:white;text-decoration:none;box-shadow:inset 0 3px #ffffff52,0 4px #064940}
+.play:active{transform:translateY(3px);box-shadow:0 1px #064940}
+aside{border-top:2px dashed #e9cd9c;margin-top:24px;padding-top:16px;font-size:15px}
+aside a{font-size:16px}
+small{display:block;font-size:14px;line-height:1.55;color:#70452e;margin-top:8px}
+footer{display:flex;justify-content:space-around;flex-wrap:wrap;font-size:14px;margin-top:12px}
+a:focus-visible{outline:3px solid #bc5425;outline-offset:3px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main><article>
+<img src="/dubu/dubu.png" alt="" width="1817" height="866">
+<section>
+<strong id="game">Tidy My Boyfriend’s Room</strong>
+<h1 id="title">Dubu invited you!</h1>
+<p id="copy">Where are those socks? Let’s find them together.</p>
+<a class="play" id="launch" href="dubu-tidy-ios://invite">Play now</a>
+<aside>
+<b id="first">아이폰에 아직 설치하지 않았다면</b>
+<small id="guide">지금은 별도의 TestFlight 초대를 받은 분만 설치할 수 있어요. Apple에서 받은 초대를 열고 게임을 설치한 뒤 이 카드로 돌아와 주세요.</small>
+<a id="help" href="../../en.html#support">설치 문의하기</a>
+</aside>
+<small id="tip" role="status" hidden></small>
+</section></article>
+<footer><a id="other" href="/dubu/join/?lang=ko&amp;device=android">안드로이드 안내</a>
+<a id="language" href="?lang=en">English</a></footer>
+</main>
+<script>
+(() => {
+  const $=id=>document.getElementById(id),query=new URLSearchParams(location.search);
+  const en=query.get('lang')!=='ko';
+  const lang=en?'en':'ko',ua=navigator.userAgent;
+  const android='/dubu/join/?lang='+lang+'&device=android';
+  if(/Android/i.test(ua)&&query.get('device')!=='ios'){location.replace(android);return}
+  $('other').href=android;
+  $('language').href='../?lang='+(en?'ko':'en')+'&device=ios';
+  if(en){
+    document.documentElement.lang='en';
+    document.title='Dubu invited you! · Tidy My Boyfriend’s Room';
+    $('help').href='../../en.html#support';
+    const words={game:'Tidy My Boyfriend’s Room',title:'Dubu invited you!',copy:'Where are those socks? Let’s find them together.',launch:'Play now',first:'New to the game on iPhone?',guide:'You need a separate TestFlight invitation from Apple. Open it to install the game, then return to this card.',help:'Installation help',other:'Android help',language:'한국어'};
+    for(const [id,s] of Object.entries(words)) $(id).textContent=s;
+  }
+  if(!/iPhone|iPod|iPad/i.test(ua)&&!(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1)){
+    $('launch').hidden=true;
+    $('copy').textContent=en?'Open this invitation on your phone.':'휴대폰에서 초대장을 열어 주세요.';
+  }
+  $('launch').addEventListener('click',()=>{
+    $('tip').textContent=en?'If the installed game does not open, try Safari.':'설치했는데 열리지 않으면 Safari에서 열어 주세요.';
+    $('tip').hidden=false;
+  });
+})();
+</script>
+</body></html>
