@@ -11,9 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="남자친구 방정리">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:url" content="https://freesis7-glitch.github.io/dubu/join/?card=2">
+<meta property="og:url" content="https://freesis7-glitch.github.io/dubu/join/?card=3">
 <meta property="og:title" content="두부의 초대장 · 남자친구 방정리">
-<meta property="og:description" content="겹친 물건을 하나씩 꺼내서 두부와 함께 정리해요. 눌러서 게임을 열거나 설치 방법을 확인하세요.">
+<meta property="og:description" content="두부랑 같이 정리할래? 겹친 물건을 하나씩 꺼내서 제자리를 찾아줘!">
 <meta property="og:image" content="https://freesis7-glitch.github.io/dubu/join/dubu-link-ko.jpg">
 <meta property="og:image:secure_url" content="https://freesis7-glitch.github.io/dubu/join/dubu-link-ko.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -23,93 +23,75 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}
-html{background:#ffefcc;color:#502816;font-family:system-ui,-apple-system,sans-serif;word-break:keep-all}
-body{margin:0;display:grid;min-height:100svh;place-items:center;background:radial-gradient(#eaa45342 1.5px,transparent 2px) 0 0 / 23px 23px}
-main{max-width:457px;width:100%;padding:24px 16px;text-align:center}
-article{background:#fffaf0;border:2px solid #7b4024;border-radius:30px;overflow:hidden;box-shadow:0 5px #ce8044,0 15px 35px #b3742f29}
-img{display:block;width:100%;height:auto}
-section{padding:0 clamp(16px,6vw,28px) 22px}
-strong{display:table;position:relative;margin:-20px auto 16px;padding:8px 22px;background:#0c6259;color:#fff8dc;border:3px solid #fff4d7;border-radius:30px;line-height:1.25;font-size:15px}
-h1{font-size:clamp(21px,6vw,27px);letter-spacing:-.045em;margin:0}
-p{margin:9px 0 21px;font-size:16px;line-height:1.45}
-a{font-weight:730;color:#095d53;display:block;text-underline-offset:4px;padding:12px 4px;overflow-wrap:anywhere}
-.play{font-size:20px;background:linear-gradient(#179986,#087366);border:2px solid #074a40;border-radius:17px;color:white;text-decoration:none;box-shadow:inset 0 3px #ffffff52,0 4px #064940}
-.play:active{transform:translateY(3px);box-shadow:0 1px #064940}
-aside{border-top:2px dashed #e9cd9c;margin-top:24px;padding-top:16px;font-size:15px}
-aside a{font-size:16px}
-#download{background:#ffde84;border-radius:14px;border:1px solid #ba782f;color:#5c3512;text-decoration:none;margin:0 0 8px}
-small{display:block;font-size:14px;line-height:1.55;color:#70452e}
-footer{display:flex;justify-content:space-around;flex-wrap:wrap;font-size:14px;margin-top:12px}
-a:focus-visible{outline:3px solid #bc5425;outline-offset:3px}
+html{background:#fff0ce;color:#502b18;font-family:system-ui,-apple-system,sans-serif;word-break:keep-all}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(#efb97e70 1.25px,transparent 1.5px) 0 0 / 22px 22px,linear-gradient(#fff7de,#ffe3b2)}
+main{width:min(100%,464px);padding:20px 16px;text-align:center}
+article{background:#fff9e8;border:2px solid #7b4024;box-shadow:0 5px #d58745,0 14px 30px #8b401621;border-radius:29px;overflow:hidden}
+a{color:#075b53;font-weight:750;text-underline-offset:4px;padding:12px 4px;display:block}
+#cover{display:block;padding:0;background:#ffebc5}
+#cover img{display:block;width:100%;height:auto}
+a:focus-visible,summary:focus-visible{outline:3px solid #923500;outline-offset:-4px}
+a:active{opacity:.86}
+section{padding:14px 19px 10px}
+#launch{display:flex;align-items:center;justify-content:center;gap:10px;color:white;text-decoration:none;font-size:21px;background:linear-gradient(#189684,#076959);border:2px solid #085247;border-radius:17px;box-shadow:inset 0 3px #ffffff4f,0 4px #074c42;min-height:56px}
+#launch:before{content:"";border:9px solid transparent;border-right:0;border-left:14px solid #ffedae}
+#launch:active{transform:translateY(3px);box-shadow:none}
+#download{font-size:15px;margin-top:7px}
+summary{font-size:14px;cursor:pointer;color:#674228;font-weight:650;padding:14px 4px}
+details{margin-top:12px}
+details[open]{background:#fffaeb;border-radius:18px;padding:0 14px 6px}
+p{margin:0;font-size:15px;line-height:1.5}
+#join{font-size:16px}
 [hidden]{display:none!important}
-
-#cover{display:block;padding:0;background:#ffebc5;position:relative}
-#cover:focus-visible{outline-offset:-5px}
-#cover:active{opacity:.86}
-main{padding:13px 14px}section{padding:18px 18px 16px}
-#game{font-size:23px;line-height:1.28}#copy{margin:6px 0 13px;color:#774b31;font-size:15px}
-#install{border:0;margin:0;padding:0}#join{margin:0 0 6px;padding:10px 0}
-#download{font-size:19px;padding:14px 6px;box-shadow:0 3px #af6529;margin-bottom:12px}
-#launch{margin-top:15px;font-size:17px;padding:11px}
-small{display:block}footer{margin-top:3px}footer a{font-size:14px}
 </style>
 </head>
 <body>
 <main><article>
-<a id="cover" href="https://play.google.com/store/apps/details?id=com.bangbaek.tidyroom" aria-label="남자친구 방정리 Google Play 설치 화면 열기"><img src="/dubu/join/dubu-link-ko.jpg" alt="남자친구 방정리" width="1200" height="630"></a>
+<a id="cover" href="https://play.google.com/store/apps/details?id=com.bangbaek.tidyroom" aria-label="남자친구 방정리 시작하기"><img src="/dubu/join/dubu-link-ko.jpg" width="1200" height="630" alt="두부랑 같이 정리할래? 남자친구 방정리"></a>
 <section>
-<h1 id="game">두부가 초대했어요!</h1>
-<p id="copy">물건을 하나씩 꺼내고 짝을 찾아주세요.</p>
-<aside id="install">
-<a id="join" href="https://play.google.com/apps/testing/com.bangbaek.tidyroom">처음이라면 먼저 테스트 참여하기</a>
-<a id="download" href="https://play.google.com/store/apps/details?id=com.bangbaek.tidyroom">Google Play에서 설치하기</a>
-<small id="guide">초대받은 한국 Google Play 계정으로 참여해 주세요. 이미 참여했다면 위 그림을 눌러도 돼요.</small>
-</aside>
-<a class="play" id="launch" href="bbtidyroom://dubu/play">설치한 게임 열기</a>
-<small hidden id="help" role="status"></small>
-</section></article>
-<footer><a id="other" href="/dubu-ios/join/?card=2&amp;device=ios">아이폰 안내</a>
-<a id="language" href="/dubu/join/en/?card=2&amp;device=android">English</a></footer>
+<a id="launch" href="bbtidyroom://dubu/play">게임 시작</a>
+<a id="download" href="https://play.google.com/store/apps/details?id=com.bangbaek.tidyroom">Google Play에서 받기</a>
+</section>
+</article>
+<details id="help"><summary>설치가 안 되나요?</summary>
+<p>처음 설치한다면 초대받은 Google 계정으로 참여한 뒤 다시 열어 주세요. 카톡에서 게임이 열리지 않으면 Chrome을 이용해 주세요.</p>
+<a id="join" href="https://play.google.com/apps/testing/com.bangbaek.tidyroom">Google Play 초대 확인</a>
+</details>
 </main>
 <script>
 (() => {
- const el=id=>document.getElementById(id);
- const query=new URLSearchParams(location.search), ua=navigator.userAgent;
- const here=document.documentElement.lang;
- const selected=query.get('lang');
- const lang=selected==='en'||selected==='ko'?selected:here;
- const suffix=(lang==='en'?'en/':'')+'?card=2';
- const raw=location.hash.slice(1);
- const ref=/^dubu=[A-HJ-NP-Z2-9]{10}$/.test(raw)?raw:'';
+ const byId=id=>document.getElementById(id);
+ const ua=navigator.userAgent, params=new URLSearchParams(location.search);
+ const here=document.documentElement.lang, userLang=params.get('lang');
+ const lang=userLang==='en'||userLang==='ko'?userLang:here;
+ const route=(lang==='en'?'en/':'')+'?card=3';
+ const code=()=>/^#dubu=[A-HJ-NP-Z2-9]{10}$/.test(location.hash)?location.hash.slice(1):'';
  const apple=/iPhone|iPod|iPad/i.test(ua)||(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1);
- if(apple&&query.get('device')!=='android'){
-    location.replace('/dubu-ios/join/'+suffix+'&device=ios');return;
+ if(apple){location.replace('/dubu-ios/join/'+route);return}
+ if(here!==lang){location.replace('/dubu/join/'+route+(code()?'#'+code():''));return}
+ const play=byId('download').href, mobile=/Android/i.test(ua);
+ const start=byId('launch'),cover=byId('cover');
+ function sync(){
+    const url=new URL(play);
+    if(code())url.searchParams.set('referrer',code());
+    byId('download').href=url.href;
+    // Never place a referral or a caller-supplied URL in the custom scheme.
+    const intent='intent://dubu/play#Intent;scheme=bbtidyroom;S.browser_fallback_url='+encodeURIComponent(url.href)+';end';
+    cover.href=start.href=mobile?intent:url.href;
+    if(!mobile)start.hidden=true;
  }
- if(here!==lang){
-    location.replace('/dubu/join/'+suffix+'&device=android'+(ref?'#'+ref:''));return;
+ sync();
+ addEventListener('hashchange',sync);
+ addEventListener('pageshow',sync);
+ if(location.hash==='#install'){byId('help').open=true;return}
+ // This route is shared across app versions. Only try once after an
+ // intentional visit in a messaging app. Never auto-launch on Back or reload.
+ const visit=performance.getEntriesByType('navigation')[0];
+ if(mobile && /KAKAOTALK|Instagram|FBAN|FBAV|FB_IAB/i.test(ua) &&
+    document.visibilityState==='visible' && !document.prerendering &&
+    (!visit||visit.type==='navigate') && !params.has('device')){
+   try{location.assign(start.href)}catch(_){}
  }
- const play=el('download').href, switchLang=el('language').href;
- const syncInvite=()=>{
-   const fragment=location.hash.slice(1);
-   const valid=/^dubu=[A-HJ-NP-Z2-9]{10}$/.test(fragment)?fragment:'';
-   const listing=new URL(play);
-   if(valid)listing.searchParams.set('referrer',valid);
-   el('download').href=listing.href;
-   el('cover').href=listing.href;
-   el('language').href=switchLang+(valid?'#'+valid:'');
-   const fallback='https://freesis7-glitch.github.io/dubu/join/'+suffix+'#'+(valid||'install');
-   el('launch').href='intent://dubu/play#Intent;scheme=bbtidyroom;S.browser_fallback_url='+encodeURIComponent(fallback)+';end';
- };
- syncInvite();
- addEventListener('hashchange',syncInvite);
- addEventListener('pageshow',syncInvite);
- if(!/Android/i.test(ua)){el('launch').hidden=true;return}
- const help=()=>{
-   el('help').hidden=false;
-   el('help').textContent=lang==='ko'?'설치했는데도 열리지 않으면 Chrome에서 열어 주세요.':'Try opening this page in Chrome if the game does not open.';
- };
- if(raw==='install')help();
- el('launch').addEventListener('click',help);
 })();
 </script>
 </body></html>
