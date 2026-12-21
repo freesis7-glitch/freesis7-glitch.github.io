@@ -8,10 +8,19 @@
 <meta name="theme-color" content="#ffefcc">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>두부의 초대장 · 남자친구 방정리</title>
-<meta property="og:title" content="두부가 친구를 초대했어요!">
-<meta property="og:description" content="나랑 같이 남자친구 방정리 할래요?">
-<meta property="og:image" content="https://freesis7-glitch.github.io/dubu/dubu.png">
-<meta property="og:image:width" content="1817"><meta property="og:image:height" content="866">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="남자친구 방정리">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://freesis7-glitch.github.io/dubu-ios/join/?card=2">
+<meta property="og:title" content="두부의 초대장 · 남자친구 방정리">
+<meta property="og:description" content="겹친 물건을 하나씩 꺼내서 두부와 함께 정리해요. 눌러서 게임을 열거나 설치 방법을 확인하세요.">
+<meta property="og:image" content="https://freesis7-glitch.github.io/dubu-ios/join/dubu-link-ko.jpg">
+<meta property="og:image:secure_url" content="https://freesis7-glitch.github.io/dubu-ios/join/dubu-link-ko.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="돋보기를 든 고양이 두부와 빨래 바구니">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}
 html{background:#ffefcc;color:#502816;font-family:system-ui,-apple-system,sans-serif;word-break:keep-all}
@@ -32,50 +41,71 @@ small{display:block;font-size:14px;line-height:1.55;color:#70452e;margin-top:8px
 footer{display:flex;justify-content:space-around;flex-wrap:wrap;font-size:14px;margin-top:12px}
 a:focus-visible{outline:3px solid #bc5425;outline-offset:3px}
 [hidden]{display:none!important}
+
+#cover{display:block;padding:0;background:#ffebc5}
+#cover:focus-visible{outline-offset:-5px}
+#cover:active{opacity:.86}
+main{padding:13px 14px}section{padding:18px 18px 16px}
+h1{font-size:23px;line-height:1.28}
+p{margin:6px 0 13px;font-size:15px}
+small{display:block}
+details{margin:12px 0 16px}
+summary{font-size:18px;background:#ffde84;border-radius:14px;border:1px solid #ba782f;color:#5c3512;padding:14px 6px;font-weight:750;box-shadow:0 3px #af6529;cursor:pointer}
+ol{padding-left:22px;text-align:left;line-height:1.5;font-size:15px}
+li{margin:8px 0}
+#help{font-size:15px}
+#launch{font-size:17px;padding:11px}
+footer{margin-top:3px}footer a{font-size:14px}
 </style>
 </head>
 <body>
 <main><article>
-<img src="/dubu/dubu.png" alt="" width="1817" height="866">
+<a id="cover" href="#install" aria-label="남자친구 방정리 아이폰 설치 방법 보기"><img src="/dubu-ios/join/dubu-link-ko.jpg" alt="남자친구 방정리" width="1200" height="630"></a>
 <section>
-<strong id="game">남자친구 방정리</strong>
-<h1 id="title">두부가 친구를 초대했어요!</h1>
-<p id="copy">양말은 어디에 숨었을까? 같이 찾아봐요.</p>
-<a class="play" id="launch" href="dubu-tidy-ios://invite">게임 시작하기</a>
-<aside>
-<b id="first">아이폰에 아직 설치하지 않았다면</b>
-<small id="guide">지금은 별도의 TestFlight 초대를 받은 분만 설치할 수 있어요. Apple에서 받은 초대를 열고 게임을 설치한 뒤 이 카드로 돌아와 주세요.</small>
-<a id="help" href="../#support">설치 문의하기</a>
-</aside>
+<h1>두부가 초대했어요!</h1>
+<p>지금은 Apple에서 별도로 초대를 받은 분만 아이폰에 설치할 수 있어요.</p>
+<details id="install">
+<summary id="steps">TestFlight로 설치하는 방법</summary>
+<ol>
+<li>App Store에서 Apple의 TestFlight를 받으세요.</li>
+<li>Apple에서 받은 게임 초대 메일에서 ‘TestFlight에서 보기’를 누르세요.</li>
+<li>TestFlight에서 ‘남자친구 방정리’ 초대를 수락하고 ‘설치’를 누르세요.</li>
+</ol>
+<a id="help" href="/dubu-ios/#support">설치 문의하기</a>
+</details>
+<a class="play" id="launch" href="dubu-tidy-ios://invite">설치한 게임 열기</a>
 <small id="tip" role="status" hidden></small>
 </section></article>
-<footer><a id="other" href="/dubu/join/?lang=ko&amp;device=android">안드로이드 안내</a>
-<a id="language" href="?lang=en">English</a></footer>
+<footer><a id="other" href="/dubu/join/?card=2&amp;device=android">안드로이드 안내</a>
+<a id="language" href="/dubu-ios/join/en/?card=2&amp;device=ios">English</a></footer>
 </main>
 <script>
 (() => {
-  const $=id=>document.getElementById(id),query=new URLSearchParams(location.search);
-  const en=query.get('lang')==='en'||(!query.has('lang')&&!/^ko/i.test(navigator.language));
-  const lang=en?'en':'ko',ua=navigator.userAgent;
-  const android='/dubu/join/?lang='+lang+'&device=android';
-  if(/Android/i.test(ua)&&query.get('device')!=='ios'){location.replace(android);return}
-  $('other').href=android;
-  $('language').href='?lang='+(en?'ko':'en')+'&device=ios';
-  if(en){
-    document.documentElement.lang='en';
-    document.title='Dubu invited you! · Tidy My Boyfriend’s Room';
-    $('help').href='../en.html#support';
-    const words={game:'Tidy My Boyfriend’s Room',title:'Dubu invited you!',copy:'Where are those socks? Let’s find them together.',launch:'Play now',first:'New to the game on iPhone?',guide:'You need a separate TestFlight invitation from Apple. Open it to install the game, then return to this card.',help:'Installation help',other:'Android help',language:'한국어'};
-    for(const [id,s] of Object.entries(words)) $(id).textContent=s;
-  }
-  if(!/iPhone|iPod|iPad/i.test(ua)&&!(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1)){
-    $('launch').hidden=true;
-    $('copy').textContent=en?'Open this invitation on your phone.':'휴대폰에서 초대장을 열어 주세요.';
-  }
-  $('launch').addEventListener('click',()=>{
-    $('tip').textContent=en?'If the installed game does not open, try Safari.':'설치했는데 열리지 않으면 Safari에서 열어 주세요.';
-    $('tip').hidden=false;
-  });
+ const byId=id=>document.getElementById(id);
+ const ua=navigator.userAgent, args=new URLSearchParams(location.search);
+ const here=document.documentElement.lang, pick=args.get('lang');
+ const language=pick==='ko'||pick==='en'?pick:here;
+ const sub=(language==='en'?'en/':'')+'?card=2';
+ if(/Android/i.test(ua)&&args.get('device')!=='ios'){
+   location.replace('/dubu/join/'+sub+'&device=android');return;
+ }
+ if(language!==here){
+   location.replace('/dubu-ios/join/'+sub+'&device=ios');return;
+ }
+ const steps=byId('install');
+ if(location.hash==='#install')steps.open=true;
+ byId('cover').addEventListener('click',e=>{
+   e.preventDefault();steps.open=true;
+   byId('steps').focus({preventScroll:true});
+   steps.scrollIntoView({block:'nearest'});
+ });
+ if(!/iPad|iPhone|iPod/i.test(ua)&&!(/Macintosh/i.test(ua)&&navigator.maxTouchPoints>1)){
+   byId('launch').hidden=true;return;
+ }
+ byId('launch').addEventListener('click',()=>{
+   byId('tip').textContent=language==='ko'?'설치했는데 열리지 않으면 Safari에서 열어 주세요.':'Try Safari if the installed game does not open.';
+   byId('tip').hidden=false;
+ });
 })();
 </script>
 </body></html>
