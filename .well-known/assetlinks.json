@@ -42,5 +42,26 @@
         ]
       }
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bangbaek.dubufeast",
+      "sha256_cert_fingerprints": [
+        "51:41:9A:57:A2:1C:14:BB:2F:E7:25:3D:B2:FC:01:CC:B5:1E:91:2F:37:DD:13:82:30:DB:52:19:64:0B:7E:72"
+      ]
+    },
+    "relation_extensions": {
+      "delegate_permission/common.handle_all_urls": {
+        "dynamic_app_link_components": [
+          {
+            "/": "/feast/apple/return/"
+          }
+        ]
+      }
+    }
   }
 ]
