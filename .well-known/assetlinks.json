@@ -51,7 +51,10 @@
       "namespace": "android_app",
       "package_name": "com.bangbaek.dubufeast",
       "sha256_cert_fingerprints": [
-        "51:41:9A:57:A2:1C:14:BB:2F:E7:25:3D:B2:FC:01:CC:B5:1E:91:2F:37:DD:13:82:30:DB:52:19:64:0B:7E:72"
+        "51:41:9A:57:A2:1C:14:BB:2F:E7:25:3D:B2:FC:01:CC:B5:1E:91:2F:37:DD:13:82:30:DB:52:19:64:0B:7E:72",
+        "A1:CA:FA:CB:25:25:FE:5F:E4:EC:C3:86:43:8D:FA:82:C3:7D:AB:CD:58:B1:B4:AD:CE:52:AE:FA:CB:CB:D2:0D",
+        "0A:01:78:A5:81:69:54:F5:35:67:F0:CF:BE:45:61:D6:1F:ED:E0:80:82:EA:0A:A1:F2:05:67:98:32:FA:22:9F",
+        "78:D7:93:BD:C2:6D:46:1E:36:A4:22:DD:FC:08:68:73:87:7A:D7:84:1B:30:F1:4F:D3:90:A2:B2:6D:58:19:20"
       ]
     },
     "relation_extensions": {
